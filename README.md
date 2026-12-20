@@ -80,6 +80,7 @@ A curated list of **awesome** Visual Studio for macOS and MonoDevelop addins, to
 
 - [MonoDevelop.Analyzers](https://github.com/Therzok/MonoDevelop.Analyzers): Set of analyzers that can be used when working on MonoDevelop (and its dependencies).
 - [MonoDevelop.Mac.Debug](https://github.com/netonjm/MonoDevelop.Mac.Debug): A set of debugging tools to help track down Cocoa issues related to first responders and visual tree layout.
+- [ReMynd](https://remyndai.com): macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Others
 
